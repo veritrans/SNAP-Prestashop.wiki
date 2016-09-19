@@ -8,7 +8,7 @@ For Prestashop installment feature, Veritrans provide **All Products Installment
 
 1. Go to your prestashop administration page and go to **Modules and Services - Modules and Services** menu.
 2. Find **Midtrans Pay** module in the module list and click **configure**.
-3. Find **Online Installment** section, change to **YES**, and Edit all necessary information
+3. Find **Online Installment** section, change to `YES`, and Edit all necessary information
 
    ![snap-woo2](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-presta2.png)
 
@@ -16,7 +16,7 @@ For Prestashop installment feature, Veritrans provide **All Products Installment
 
 1. Go to your prestashop administration page and go to **Modules and Services - Modules and Services** menu.
 2. Find **Midtrans Pay** module in the module list and click **configure**.
-3. Find **Offline Installment** section, change to **YES**, and Edit all necessary information
+3. Find **Offline Installment** section, change to `YES`, and Edit all necessary information
 
    ![snap-woo3](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-presta3.png)
 
