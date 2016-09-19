@@ -10,7 +10,7 @@
 
 1. [Download](/archive/master.zip) the modules from this repository.
 2. Extract the modules, then rename the folder modules as **midtranspay** and zip this modules as **midtranspay.zip**.
-3. Go to your Prestashop administration page and go to **"Modules and Services - Modules and Services"** menu.
+3. Go to your Prestashop administration page and go to **Modules and Services - Modules and Services** menu.
 4. Click on the **Add a new module** and locate the **midtranspay.zip** file, then upload it.
 5. Find the **Midtrans Pay** module in the module list and click **install**, then enable it.
 6. Find the **Midtrans Pay** module in the module list and click **configure**.
