@@ -16,6 +16,6 @@ SNAP-Prestashop is a plugin created for a faster merchant integration process wi
 
 ## Get Help
 
-- [Veritrans Registration](https://my.veritrans.co.id/register)
-- [Veritrans Documentation](http://docs.veritrans.co.id/)
-- Email us if you have any question to support[at]veritrans.co.id
+* [Veritrans registration](https://my.veritrans.co.id/register)
+* [SNAP documentation](http://snap-docs.veritrans.co.id)
+* Can't find answer you looking for? email to [support@veritrans.co.id](mailto:support@veritrans.co.id)
