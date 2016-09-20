@@ -8,7 +8,7 @@
 2. Find **Midtrans Pay** module in the module list and click **configure**.
 3. Find **Enable Promo Payment** section, change to `YES`, and Edit all necessary information
 
-![snap-woo4](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-presta4.png)
+   ![snap-woo4](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-presta4.png)
 
 ##### What is CC BIN Number?
 CC BIN Number is The first 6 digits of a credit card number, These identify the institution that issued the card to the card holder.
