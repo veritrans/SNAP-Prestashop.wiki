@@ -10,7 +10,7 @@ For Prestashop installment feature, Veritrans provide **All Products Installment
 2. Find **Midtrans Pay** module in the module list and click **configure**.
 3. Find **Online Installment** section, change to `YES`, and Edit all necessary information
 
-   ![snap-woo2](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-presta2.png)
+   ![snap-presta2](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-presta2.png)
 
 ## Offline Installment Configuration
 
@@ -18,7 +18,7 @@ For Prestashop installment feature, Veritrans provide **All Products Installment
 2. Find **Midtrans Pay** module in the module list and click **configure**.
 3. Find **Offline Installment** section, change to `YES`, and Edit all necessary information
 
-   ![snap-woo3](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-presta3.png)
+   ![snap-presta3](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-presta3.png)
 
 ##### What is CC BIN Number?
 CC BIN Number is The first 6 digits of a credit card number, These identify the institution that issued the card to the card holder.
