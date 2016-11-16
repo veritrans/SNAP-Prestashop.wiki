@@ -2,11 +2,11 @@
 
 ## What is Snap?
 
-SNAP is our latest invention. By using SNAP, payment page will appear as a pop-up display in your webpage instead of redirecting customers to our website. Try our product [here](https://demo.veritrans.co.id)!
+SNAP is our latest invention. By using SNAP, payment page will appear as a pop-up display in your webpage instead of redirecting customers to our website. Try our product [here](https://demo.midtrans.com)!
 
 ## What is SNAP-Prestashop?
 
-SNAP-Prestashop is a plugin created for a faster merchant integration process with Veritrans. In addition, we developed a standardized general plugin in which you can fork to meet your special needs.
+SNAP-Prestashop is a plugin created for a faster merchant integration process with Midtrans. In addition, we developed a standardized general plugin in which you can fork to meet your special needs.
 
 ## Payment methods featured
 
@@ -16,6 +16,6 @@ SNAP-Prestashop is a plugin created for a faster merchant integration process wi
 
 ## Get Help
 
-* [Veritrans registration](https://my.veritrans.co.id/register)
-* [SNAP documentation](http://snap-docs.veritrans.co.id)
-* Can't find answer you looking for? email to [support@veritrans.co.id](mailto:support@veritrans.co.id)
+* [Midtrans registration](https://account.midtrans.com/register)
+* [SNAP documentation](https://snap-docs.midtrans.com)
+* Can't find answer you looking for? email to [support@midtrans.com](mailto:support@midtrans.com)
