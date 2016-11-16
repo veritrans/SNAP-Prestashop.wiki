@@ -16,7 +16,7 @@
 6. Find the **Midtrans Pay** module in the module list and click **configure**.
   * Fill **Payment Button Display Title** with text button that you want to display to customer.
   * Select **Environment**, Sandbox is for testing transaction, Production is for real transaction.
-  * Fill in the **client key** & **server key**. You can find this credential on Veritrans MAP Dashboard.
+  * Fill in the **client key** & **server key**. You can find this credential on Midtrans MAP Dashboard.
   * Note: key for Sandbox & Production is different, make sure you use the correct one.
   * **Map payment SUCCESS status to:** select your desired order status when payment is success.
   * **Map payment FAILURE status to:** select your desired order status when payment is failure.
@@ -25,9 +25,9 @@
 
          ![Presta Settings](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-presta1.png)
 
-### Veritrans MAP Configuration
+### Midtrans MAP Configuration
 
-1. Login to your Veritrans MAP Dashboard.
+1. Login to your Midtrans MAP Dashboard.
 2. Select your environment (sandbox or production)
    * Insert`http://[your-site-url]/index.php?fc=module&module=midtranspay&controller=notification` as your Payment Notification URL.
    * Insert `http://[your-site-url]/index.php?fc=module&module=midtranspay&controller=success` as your Finish Redirect URL.
