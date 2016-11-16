@@ -1,1 +1,1 @@
-You know what... Read this Wiki, and we hope you can integrate to Veritrans faster.
+You know what... Read this Wiki, and we hope you can integrate to Midtrans faster.
