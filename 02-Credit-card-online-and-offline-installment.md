@@ -1,4 +1,4 @@
-For Prestashop installment feature, Veritrans provide **All Products Installment**
+For Prestashop installment feature, Midtrans provide **All Products Installment**
 
 **All products installment** is an installment feature that enable the products in your shop to be paid with the same tenor. For this feature, payment with installment can be executed if the total amount of a transaction exceeds the bank minimum requirement.
 
